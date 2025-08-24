@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Rahul Shetty Login">
+    <listeners>
+        <listener class-name="com.basetest.Listener"></listener>
+    </listeners>
+    <test name="Login Test">
+      <!--  <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>-->
+        <classes>
+            <class name="com.tests.LoginFormTest">
+              <!--  <methods>
+                    <include name="selectStaticDropdown"/>
+                </methods>-->
+            </class>
+        </classes>
+    </test>
+</suite>

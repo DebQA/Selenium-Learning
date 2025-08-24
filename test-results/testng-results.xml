@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="4" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-21T17:07:54 SGT" name="All Test Suite" finished-at="2025-08-21T17:08:00 SGT" duration-ms="5275">
+    <groups>
+      <group name="smoke">
+        <method signature="LaunchBrowser.init()[pri:0, instance:org.example.LaunchBrowser@69b2283a]" name="init" class="org.example.LaunchBrowser"/>
+        <method signature="LaunchBrowser.openBrowser(java.lang.String)[pri:1, instance:org.example.LaunchBrowser@69b2283a]" name="openBrowser" class="org.example.LaunchBrowser"/>
+        <method signature="LaunchBrowser.selectPaxDropdown()[pri:3, instance:org.example.LaunchBrowser@69b2283a]" name="selectPaxDropdown" class="org.example.LaunchBrowser"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-08-21T17:07:54 SGT" name="C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning" finished-at="2025-08-21T17:08:00 SGT" duration-ms="5275">
+      <class name="org.example.LaunchBrowser">
+        <test-method signature="init()[pri:0, instance:org.example.LaunchBrowser@69b2283a]" started-at="2025-08-21T17:07:54 SGT" name="init" finished-at="2025-08-21T17:07:56 SGT" duration-ms="1849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="openBrowser(java.lang.String)[pri:1, instance:org.example.LaunchBrowser@69b2283a]" started-at="2025-08-21T17:07:56 SGT" name="openBrowser" finished-at="2025-08-21T17:07:58 SGT" depends-on-methods="org.example.LaunchBrowser.init" duration-ms="2028" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://rahulshettyacademy.com/dropdownsPractise/]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="selectPaxDropdown()[pri:3, instance:org.example.LaunchBrowser@69b2283a]" started-at="2025-08-21T17:07:58 SGT" name="selectPaxDropdown" finished-at="2025-08-21T17:07:59 SGT" duration-ms="998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectPaxDropdown -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:org.example.LaunchBrowser@69b2283a]" started-at="2025-08-21T17:07:59 SGT" name="closeBrowser" finished-at="2025-08-21T17:08:00 SGT" duration-ms="332" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- org.example.LaunchBrowser -->
+    </test> <!-- C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning -->
+  </suite> <!-- All Test Suite -->
+</testng-results>

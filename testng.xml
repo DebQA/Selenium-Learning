@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <parameter name="URL" value="https://rahulshettyacademy.com/dropdownsPractise/"/>
+    <test verbose="2" preserve-order="true" name="C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="org.example.LaunchBrowser">
+              <!--  <methods>
+                    <include name="selectStaticDropdown"/>
+                </methods>-->
+            </class>
+        </classes>
+    </test>
+</suite>

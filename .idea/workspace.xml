@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b7db9381-2ec4-4323-94e3-e70c5bf8c73d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/intellij-javadocs-4.0.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Learning/SeleniumLearning.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Learning/SeleniumLearning.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Screenshot/element.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reports/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/pageobjectmodel/BaseUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/pageobjectmodel/DashboardPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/pageobjectmodel/LoginPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/resources/ExtentReporterNG.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/resources/GlobalData.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/basetest/BrowserInit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/basetest/Listener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/cucumber/Login.feature" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/stepdefinition/LoginTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/testdata/validData.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/testrunner/TestNGTestRunner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/tests/LoginFormTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/example/LaunchBrowser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/example/SeleniumFour.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/example/StreamsLearning.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/All Test Suite/C__Users_IN-LT-94_Desktop_Job docs_Selenium_SeleniumLearning.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/All Test Suite/C__Users_IN-LT-94_Desktop_Job docs_Selenium_SeleniumLearning.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/bullet_point.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/collapseall.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/emailable-report.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/failed.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/jquery-3.6.0.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/junitreports/TEST-org.example.LaunchBrowser.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/navigator-bullet.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/passed.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/skipped.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/testng-reports.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/testng-reports.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/testng-reports1.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/testng-reports2.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test-results/testng-results.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testng-run.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="31VktjOG6emfu9ZxU21tfjBjeEW" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Global Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\IN-LT-94\Desktop\Job docs\Selenium\SeleniumLearning" />
+    </key>
+    <key name="ExtractSuperBase.RECENT_KEYS">
+      <recent name="com.basetest" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.example" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.StreamsLearning">
+    <configuration name="StreamsLearning" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.example.StreamsLearning" />
+      <module name="SeleniumLearning" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng-run.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="SeleniumLearning" />
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng-run.xml" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng.xml" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="SeleniumLearning" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
+      <extension name="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </extension>
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/testng.xml" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="C:\Users\IN-LT-94\Desktop\Job docs\Selenium\SeleniumLearning\test-results" />
+      <option name="USE_DEFAULT_REPORTERS" value="true" />
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoginFormTest.loginWithValidCredentials" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="SeleniumLearning" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.tests" />
+      <option name="MAIN_CLASS_NAME" value="com.tests.LoginFormTest" />
+      <option name="METHOD_NAME" value="loginWithValidCredentials" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestNGTestRunner" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="SeleniumLearning" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.testrunner.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.testrunner" />
+      <option name="MAIN_CLASS_NAME" value="com.testrunner.TestNGTestRunner" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.StreamsLearning" />
+      <item itemvalue="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng-run.xml" />
+      <item itemvalue="TestNG.LoginFormTest.loginWithValidCredentials" />
+      <item itemvalue="TestNG.TestNGTestRunner" />
+      <item itemvalue="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng.xml" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.StreamsLearning" />
+        <item itemvalue="TestNG.TestNGTestRunner" />
+        <item itemvalue="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng-run.xml" />
+        <item itemvalue="TestNG.LoginFormTest.loginWithValidCredentials" />
+        <item itemvalue="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng.xml" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b7db9381-2ec4-4323-94e3-e70c5bf8c73d" name="Changes" comment="" />
+      <created>1755616845465</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755616845465</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+</project>
