@@ -66,9 +66,9 @@ public class BrowserInit {
     }
     @BeforeMethod
     public LoginPage launchApp() throws IOException {
-        driver = initDriver();
-        driver.get(baseUrl);
-        return new LoginPage(driver);
+            driver = initDriver();
+            driver.get(baseUrl);
+            return new LoginPage(driver);
     }
 
     @AfterMethod

@@ -5,52 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b7db9381-2ec4-4323-94e3-e70c5bf8c73d" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/intellij-javadocs-4.0.1.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Learning/SeleniumLearning.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Learning/SeleniumLearning.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Screenshot/element.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/reports/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/pageobjectmodel/BaseUtils.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/pageobjectmodel/DashboardPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/pageobjectmodel/LoginPage.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/resources/ExtentReporterNG.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/resources/GlobalData.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/basetest/BrowserInit.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/basetest/Listener.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/cucumber/Login.feature" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/stepdefinition/LoginTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/testdata/validData.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/testrunner/TestNGTestRunner.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/tests/LoginFormTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/org/example/LaunchBrowser.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/org/example/SeleniumFour.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/org/example/StreamsLearning.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/All Test Suite/C__Users_IN-LT-94_Desktop_Job docs_Selenium_SeleniumLearning.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/All Test Suite/C__Users_IN-LT-94_Desktop_Job docs_Selenium_SeleniumLearning.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/bullet_point.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/collapseall.gif" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/emailable-report.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/failed.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/jquery-3.6.0.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/junitreports/TEST-org.example.LaunchBrowser.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/navigator-bullet.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/passed.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/skipped.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/testng-reports.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/testng-reports.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/testng-reports1.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/testng-reports2.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test-results/testng-results.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testng-run.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/reports/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/reports/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/basetest/BrowserInit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/basetest/BrowserInit.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -101,7 +58,7 @@
       <recent name="org.example" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.StreamsLearning">
+  <component name="RunManager" selected="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng-run.xml">
     <configuration name="StreamsLearning" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="org.example.StreamsLearning" />
       <module name="SeleniumLearning" />
@@ -199,9 +156,9 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng-run.xml" />
         <item itemvalue="Application.StreamsLearning" />
         <item itemvalue="TestNG.TestNGTestRunner" />
-        <item itemvalue="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng-run.xml" />
         <item itemvalue="TestNG.LoginFormTest.loginWithValidCredentials" />
         <item itemvalue="TestNG.C:/Users/IN-LT-94/Desktop/Job docs/Selenium/SeleniumLearning/testng.xml" />
       </list>
